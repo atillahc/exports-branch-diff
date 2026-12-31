@@ -1,0 +1,11 @@
+{
+  "name": "imaginary-beacon",
+  "exports": {
+    ".": {
+      "node": { "import": "./esm.js", "require": "./common.cjs" },
+      "default": "./fallback.js"
+    },
+    "./signal": { "browser": "./signal.js", "default": "./signal.js" },
+    "./internal": null
+  }
+}

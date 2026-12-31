@@ -1,0 +1,8 @@
+{
+  "name": "exports-branch-diff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "exports-branch-diff": "./cli.mjs" },
+  "scripts": { "test": "node --test" }
+}

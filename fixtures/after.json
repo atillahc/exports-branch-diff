@@ -1,0 +1,12 @@
+{
+  "name": "imaginary-beacon",
+  "exports": {
+    ".": {
+      "import": "./portable.js",
+      "node": { "require": "./common.cjs" },
+      "default": "./fallback.js"
+    },
+    "./signal": { "default": "./signal.js", "browser": "./signal.js" },
+    "./internal": { "node": "./internal.js" }
+  }
+}
